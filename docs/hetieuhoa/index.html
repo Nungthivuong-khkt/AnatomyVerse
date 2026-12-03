@@ -1,0 +1,192 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Hệ tiêu hóa - AnatomyVerse</title>
+
+<style>
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: #050b18;
+  color: white;
+  font-family: Arial, sans-serif;
+  overflow: hidden;
+}
+
+/* TÊN ANATOMYVERSE */
+.brand {
+  position: fixed;
+  top: 22px;
+  left: 28px;
+  z-index: 5;
+  font-size: 23px;
+  font-weight: bold;
+  letter-spacing: 3px;
+  text-shadow: 0 0 15px #55baff;
+}
+
+/* MÔ HÌNH 3D */
+.model {
+  position: fixed;
+  inset: 0;
+}
+
+.model iframe {
+  width: 100%;
+  height: 100%;
+  border: 0;
+}
+
+/* KHU VỰC CÁC NÚT HỌC LIỆU */
+.resources {
+  position: fixed;
+  bottom: 25px;
+  left: 0;
+  right: 0;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 35px;
+  z-index: 10;
+  pointer-events: none;
+}
+
+/* NÚT HÌNH TRÒN */
+.resource {
+  width: 70px;
+  height: 70px;
+  border-radius: 50%;
+  background: white;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  box-shadow: 0 0 20px #0009;
+  transition: .25s;
+  pointer-events: auto;
+  text-decoration: none;
+}
+
+.resource:hover {
+  transform: scale(1.12);
+}
+
+.resource img {
+  width: 43px;
+  height: 43px;
+  object-fit: contain;
+}
+
+.resource svg {
+  width: 43px;
+  height: 43px;
+}
+
+/* YOUTUBE NẰM CHÍNH GIỮA */
+.youtube {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.youtube:hover {
+  transform: translateX(-50%) scale(1.12);
+}
+
+/* GIAO DIỆN ĐIỆN THOẠI */
+@media(max-width:600px) {
+  .brand {
+    font-size: 18px;
+    left: 15px;
+    top: 15px;
+  }
+
+  .resources {
+    padding: 0 18px;
+    bottom: 18px;
+  }
+
+  .resource {
+    width: 55px;
+    height: 55px;
+  }
+
+  .resource img,
+  .resource svg {
+    width: 34px;
+    height: 34px;
+  }
+}
+</style>
+</head>
+
+<body>
+
+<!-- TÊN DỰ ÁN -->
+<div class="brand">ANATOMYVERSE</div>
+
+<!-- MÔ HÌNH 3D HỆ TIÊU HÓA -->
+<div class="model">
+  <iframe
+    title="Human Digestive System"
+    src="https://sketchfab.com/models/6d7bec2eac7b4c34abc6078ddd2170f2/embed"
+    allow="autoplay; fullscreen; xr-spatial-tracking"
+    allowfullscreen>
+  </iframe>
+</div>
+
+<!-- CÁC NÚT HỌC LIỆU -->
+<div class="resources">
+
+  <!-- WAYGROUND - GÓC TRÁI -->
+  <a class="resource"
+     href="https://wayground.com/join?gc=42973387&source=liveDashboard"
+     target="_blank"
+     rel="noopener noreferrer"
+     title="Wayground">
+
+    <img
+      src="https://www.google.com/s2/favicons?domain=wayground.com&sz=128"
+      alt="Wayground">
+  </a>
+
+  <!-- YOUTUBE - CHÍNH GIỮA -->
+  <a class="resource youtube"
+     href="https://www.youtube.com/watch?v=d9CVTk9NivA"
+     target="_blank"
+     rel="noopener noreferrer"
+     title="YouTube">
+
+    <svg viewBox="0 0 48 48"
+         xmlns="http://www.w3.org/2000/svg">
+
+      <rect x="3" y="9" width="42" height="30"
+            rx="9" fill="#FF0000"/>
+
+      <path d="M20 16.5L32 24L20 31.5Z"
+            fill="#FFFFFF"/>
+    </svg>
+  </a>
+
+  <!-- WIKIPEDIA - GÓC PHẢI -->
+  <a class="resource"
+     href="https://vi.wikipedia.org/wiki/H%E1%BB%87_ti%C3%AAu_h%C3%B3a_ng%C6%B0%E1%BB%9Di"
+     target="_blank"
+     rel="noopener noreferrer"
+     title="Wikipedia">
+
+    <img
+      src="https://upload.wikimedia.org/wikipedia/commons/8/80/Wikipedia-logo-v2.svg"
+      alt="Wikipedia">
+  </a>
+
+</div>
+
+</body>
+</html>
