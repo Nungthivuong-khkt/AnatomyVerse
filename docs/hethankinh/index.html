@@ -1,0 +1,172 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ANATOMYVERSE - Hệ thần kinh</title>
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #050b18;
+    color: white;
+    font-family: Arial, sans-serif;
+    overflow: hidden;
+}
+
+.brand {
+    position: absolute;
+    top: 20px;
+    left: 25px;
+    z-index: 10;
+    font-size: 20px;
+    font-weight: bold;
+    letter-spacing: 3px;
+    color: #ffffff;
+}
+
+.viewer {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.viewer iframe {
+    width: 100%;
+    height: 100%;
+    border: none;
+}
+
+.resource {
+    position: absolute;
+    z-index: 20;
+    width: 58px;
+    height: 58px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-decoration: none;
+    transition: 0.25s;
+}
+
+.resource:hover {
+    transform: scale(1.15);
+}
+
+.resource img {
+    width: 35px;
+    height: 35px;
+    object-fit: contain;
+}
+
+/* WAYGROUND */
+.wayground {
+    left: 25px;
+    bottom: 30px;
+    background: #f3a1df;
+}
+
+/* YOUTUBE */
+.youtube {
+    left: 50%;
+    bottom: 30px;
+    transform: translateX(-50%);
+    background: #ff0000;
+}
+
+.youtube:hover {
+    transform: translateX(-50%) scale(1.15);
+}
+
+/* WIKIPEDIA */
+.wikipedia {
+    right: 25px;
+    bottom: 30px;
+    background: #ffffff;
+}
+
+@media (max-width: 600px) {
+    .brand {
+        font-size: 16px;
+        top: 15px;
+        left: 15px;
+    }
+
+    .resource {
+        width: 48px;
+        height: 48px;
+    }
+
+    .resource img {
+        width: 29px;
+        height: 29px;
+    }
+
+    .wayground {
+        left: 15px;
+        bottom: 18px;
+    }
+
+    .youtube {
+        bottom: 18px;
+    }
+
+    .wikipedia {
+        right: 15px;
+        bottom: 18px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<div class="brand">ANATOMYVERSE</div>
+
+<!-- MÔ HÌNH 3D HỆ THẦN KINH -->
+<div class="viewer">
+    <iframe
+        title="Nerves system"
+        src="https://sketchfab.com/models/3db707928e274e3bb72b3f7536a2da17/embed"
+        allow="autoplay; fullscreen; xr-spatial-tracking"
+        allowfullscreen>
+    </iframe>
+</div>
+
+<!-- WAYGROUND -->
+<a class="resource wayground"
+   href="https://wayground.com/join?gc=57597995&source=liveDashboard"
+   target="_blank"
+   title="Wayground">
+    <img src="https://www.google.com/s2/favicons?domain=wayground.com&sz=128"
+         alt="Wayground">
+</a>
+
+<!-- YOUTUBE -->
+<a class="resource youtube"
+   href="https://www.youtube.com/watch?v=MvRsTqey5J8"
+   target="_blank"
+   title="Khám phá hệ thần kinh">
+    <img src="https://www.google.com/s2/favicons?domain=youtube.com&sz=128"
+         alt="YouTube">
+</a>
+
+<!-- WIKIPEDIA -->
+<a class="resource wikipedia"
+   href="https://vi.wikipedia.org/wiki/H%E1%BB%87_th%E1%BA%A7n_kinh"
+   target="_blank"
+   title="Hệ thần kinh - Wikipedia">
+    <img src="https://www.google.com/s2/favicons?domain=wikipedia.org&sz=128"
+         alt="Wikipedia">
+</a>
+
+</body>
+</html>
